@@ -1,16 +1,18 @@
-# demo_gridview
+# Flutter ListView.builder with API
 
-A new Flutter project.
+Fetches the first 20 games from the [FreeToGame API](https://www.freetogame.com/api-doc) and renders them with `ListView.builder`.
 
-## Getting Started
+Part of my Mobile Programming practicum exercises.
 
-This project is a starting point for a Flutter application.
+## What it covers
 
-A few resources to get you started if this is your first Flutter project:
+- HTTP request in `initState` with the `http` package
+- Building list items on demand with `ListView.builder`
+- Network images with `Image.network`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
